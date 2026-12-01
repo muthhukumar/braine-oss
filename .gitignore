@@ -1,0 +1,13 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+
+# Signing material stays local
+keystore.properties
+*.keystore
+*.jks
+.DS_Store
